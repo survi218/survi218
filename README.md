@@ -44,7 +44,7 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | **CI/CD** | Jenkins, GitHub Actions, AWS CodeDeploy |
 
 <details>
-<summary>Tools and practices I’m exploring next</summary>
+<summary>What I’m working on and learning</summary>
 
 - **API design** · GraphQL, gRPC, Protocol Buffers, and API gateway patterns
 - **Real-time communication** · WebSockets and Server-Sent Events (SSE)
