@@ -38,6 +38,8 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | **Relational databases** | PostgreSQL, MySQL |
 | **NoSQL & caching** | Amazon DynamoDB, MongoDB, Redis |
 | **Data warehousing** | Snowflake |
+| **Event streaming** | Apache Kafka |
+| **Messaging & notifications** | Amazon SQS (message queues), Amazon SNS (publish/subscribe) |
 | **Containers & infrastructure** | Docker, Kubernetes, Terraform |
 | **CI/CD** | Jenkins, GitHub Actions, AWS CodeDeploy |
 
