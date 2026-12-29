@@ -23,7 +23,7 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 - **LLMs** · Prompt design, structured outputs, and tool calling with Spring AI, LangChain4j, and Amazon Bedrock
 - **Retrieval (RAG)** · Document ingestion, embeddings, vector search with pgvector, and citations
 - **Agentic AI** · AI agents, Model Context Protocol (MCP), guardrails, and evaluation
-- **Coding assistants** · Claude, Google Gemini, GitHub Copilot, ChatGPT, and Codex
+- **Coding assistants** · Claude, Claude Code, Windsurf, Google Gemini, GitHub Copilot, ChatGPT, and Codex
 
 ## ![](./assets/code.svg) My engineering stack
 
@@ -33,7 +33,8 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | **Frontend** | Vue.js, Angular, React, HTML, CSS, micro-frontends |
 | **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js, REST APIs |
 | **Security** | Spring Security, OAuth 2.0, JWT, role-based access control |
-| **Observability** | Splunk, New Relic, ELK Stack, PagerDuty |
+| **Observability** | Splunk, New Relic, ELK Stack |
+| **Incident management** | PagerDuty for on-call alerts and ServiceNow for creating and tracking incidents through resolution |
 | **Data** | PostgreSQL, Redis, MongoDB, Snowflake |
 | **Containers & infrastructure** | Docker, Kubernetes, Terraform |
 | **CI/CD** | Jenkins, GitHub Actions, AWS CodeDeploy |
@@ -42,9 +43,10 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 <summary>Tools and practices I’m exploring next</summary>
 
 - **Identity and access** · OpenID Connect, passkeys, step-up MFA, and fine-grained entitlements
-- **Kubernetes and GitOps** · kind, Minikube, Helm, Kustomize, Argo CD, autoscaling, and rolling updates
+- **Kubernetes and GitOps** · kind, Minikube, Helm, Kustomize, Argo CD, and autoscaling
 - **Reliability** · OpenTelemetry, Prometheus, Grafana, and Resilience4j
-- **Testing and delivery** · Testcontainers, Playwright, SonarQube, Dependabot, Trivy, Amazon ECR, AWS AppConfig, and canary deployments
+- **Deployment strategies** · Blue-green deployments, canary releases, rolling updates, and rollback procedures
+- **Testing and delivery** · Testcontainers, Playwright, SonarQube, Dependabot, Trivy, Amazon ECR, and AWS AppConfig
 
 </details>
 
