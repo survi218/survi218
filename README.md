@@ -14,6 +14,7 @@ What happens when a request times out or a message arrives twice? Those are the 
 - **Networking** · VPC, Route 53, and Application Load Balancer
 - **Data and storage** · RDS for PostgreSQL, DynamoDB, and S3
 - **Access and monitoring** · IAM and CloudWatch
+- **CI/CD** · I’ve used AWS CodeDeploy to deploy applications as part of automated release pipelines.
 
 ## ![](./assets/ai.svg) AI application engineering
 
@@ -34,7 +35,8 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | **Security** | Spring Security, OAuth 2.0, JWT, role-based access control |
 | **Observability** | Splunk, New Relic, ELK Stack, PagerDuty |
 | **Data** | PostgreSQL, Redis, MongoDB, Snowflake |
-| **Containers & delivery** | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions |
+| **Containers & infrastructure** | Docker, Kubernetes, Terraform |
+| **CI/CD** | Jenkins, GitHub Actions, AWS CodeDeploy |
 
 <details>
 <summary>Tools and practices I’m exploring next</summary>
