@@ -46,10 +46,12 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 <details>
 <summary>Tools and practices I’m exploring next</summary>
 
-- **API design** · GraphQL for querying related data across services
+- **API design** · GraphQL, gRPC, Protocol Buffers, and API gateway patterns
+- **Real-time communication** · WebSockets and Server-Sent Events (SSE)
+- **Distributed systems** · Event-driven architecture, Domain-Driven Design (DDD), CQRS, and the Saga pattern
 - **Identity and access** · OpenID Connect, passkeys, step-up MFA, and fine-grained entitlements
 - **Kubernetes and GitOps** · kind, Minikube, Helm, Kustomize, Argo CD, and autoscaling
-- **Reliability** · OpenTelemetry, Prometheus, Grafana, and Resilience4j
+- **Reliability** · OpenTelemetry, Prometheus, Grafana, and fault tolerance with Resilience4j circuit breakers
 - **Deployment strategies** · Blue-green deployments, canary releases, rolling updates, and rollback procedures
 - **Testing and delivery** · Testcontainers, Playwright, SonarQube, Dependabot, Trivy, Amazon ECR, and AWS AppConfig
 
