@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264">
+<title>Suren | Senior Software Engineer</title>
+<defs>
+<linearGradient id="bg" x2="1" y2="0.45"><stop stop-color="#0b1727"/><stop offset="1" stop-color="#102e38"/></linearGradient>
+<pattern id="dot" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1.2" fill="#83d9d1" opacity=".19"/></pattern>
+<style>
+.flow{stroke-dasharray:22 650; animation:travel 7s linear infinite}
+@keyframes travel{from{stroke-dashoffset:22}to{stroke-dashoffset:-650}}
+@media (prefers-reduced-motion:reduce){.flow{animation:none}}
+</style>
+</defs>
+<rect width="1200" height="264" rx="16" fill="url(#bg)"/>
+<rect x="648" width="552" height="264" fill="url(#dot)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="52" y="69" font-size="19" letter-spacing="3.2" font-weight="bold" fill="#89e0c8">SENIOR SOFTWARE ENGINEER</text>
+<text x="48" y="155" font-size="82" font-weight="bold" letter-spacing="-3" fill="#f3f8fa">Suren</text>
+<text x="52" y="211" font-size="27" fill="#c2d6e1">Full-stack development  ·  Cloud  ·  Applied AI</text>
+</g>
+<g transform="translate(0 96)"><path d="M755 81 918 17 1081 81 918 145Z" fill="#102c36" fill-opacity=".87" stroke="#568caa" stroke-width="1.8"/><path d="M796 65 959 129 M837 49 1000 113 M877 33 1040 97 M796 97 959 33 M837 113 1000 49 M877 129 1040 65" stroke="#77b9cb" stroke-opacity=".2"/></g>
+<g transform="translate(0 48)"><path d="M755 81 918 17 1081 81 918 145Z" fill="#102c36" fill-opacity=".87" stroke="#78bbdd" stroke-width="1.8"/><path d="M796 65 959 129 M837 49 1000 113 M877 33 1040 97 M796 97 959 33 M837 113 1000 49 M877 129 1040 65" stroke="#77b9cb" stroke-opacity=".2"/></g>
+<g transform="translate(0 0)"><path d="M755 81 918 17 1081 81 918 145Z" fill="#102c36" fill-opacity=".87" stroke="#76e6c2" stroke-width="1.8"/><path d="M796 65 959 129 M837 49 1000 113 M877 33 1040 97 M796 97 959 33 M837 113 1000 49 M877 129 1040 65" stroke="#77b9cb" stroke-opacity=".2"/></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M667 115 H750 L837 81 918 49 1000 81 V177 L1082 209 H1173" stroke="#6ce8c9" stroke-width="2" opacity=".6"/>
+<path class="flow" d="M667 115 H750 L837 81 918 49 1000 81 V177 L1082 209 H1173" stroke="#b5ffe2" stroke-width="4"/>
+</g>
+<g fill="#9af2d3" stroke="#153d44" stroke-width="3"><circle cx="750" cy="115" r="6"/><circle cx="918" cy="49" r="6"/><circle cx="1000" cy="81" r="6"/><circle cx="1000" cy="177" r="6"/><circle cx="1082" cy="209" r="6"/></g>
+</svg>
