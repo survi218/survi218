@@ -31,7 +31,7 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | --- | --- |
 | **Languages** | Java, Python, TypeScript, JavaScript, Go, SQL |
 | **Frontend** | Vue.js, Angular, React, HTML, CSS, micro-frontends |
-| **Backend** | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js, REST APIs |
+| **Backend** | Java microservices, REST APIs, Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js |
 | **Security** | Spring Security, OAuth 2.0, JWT, role-based access control |
 | **Observability** | Splunk, New Relic, ELK Stack |
 | **Incident management** | PagerDuty for on-call alerts and ServiceNow for creating and tracking incidents through resolution |
