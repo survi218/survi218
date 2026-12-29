@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="87" height="30" viewBox="0 0 87 30">
+<rect width="87" height="30" rx="7" fill="#372958"/>
+<path transform="translate(9 5) scale(.83)" d="M3 12h7Q14 12 15 5H21 M10 12Q14 12 15 19H21 M10 12H21" stroke="#d1adff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#d1adff">Kafka</text>
+</svg>

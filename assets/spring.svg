@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="125" height="30" viewBox="0 0 125 30">
+<rect width="125" height="30" rx="7" fill="#183e34"/>
+<path transform="translate(9 5) scale(.83)" d="M3 17Q1 7 13 6L21 3Q22 21 9 21Q5 21 3 17Z M2 22 16 10" stroke="#95eda3" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#95eda3">Spring Boot</text>
+</svg>

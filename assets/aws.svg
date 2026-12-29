@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="77" height="30" viewBox="0 0 77 30">
+<rect width="77" height="30" rx="7" fill="#48351c"/>
+<path transform="translate(9 5) scale(.83)" d="M7 19h11a4.5 4.5 0 0 0 .5-9A7 7 0 0 0 5 9a5.1 5.1 0 0 0 2 10Z" stroke="#ffce74" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ffce74">AWS</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="94" height="30" viewBox="0 0 94 30">
+<rect width="94" height="30" rx="7" fill="#143951"/>
+<path transform="translate(9 5) scale(.83)" d="M2 12h20l-4 7H6Z M5 9h3 M11 9h3 M17 9h3 M11 5h3" stroke="#75cbff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#75cbff">Docker</text>
+</svg>

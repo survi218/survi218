@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="30" viewBox="0 0 124 30">
+<rect width="124" height="30" rx="7" fill="#213464"/>
+<path transform="translate(9 5) scale(.83)" d="M12 2 21 7 21 17 12 22 3 17 3 7Z M3 7 12 12 21 7 M12 12V22" stroke="#9bbcff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="36" y="20" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#9bbcff">Kubernetes</text>
+</svg>
