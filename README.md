@@ -35,7 +35,9 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 | **Security** | Spring Security, OAuth 2.0, JWT, role-based access control |
 | **Observability** | Splunk, New Relic, ELK Stack |
 | **Incident management** | PagerDuty for on-call alerts and ServiceNow for creating and tracking incidents through resolution |
-| **Data** | PostgreSQL, Redis, MongoDB, Snowflake |
+| **Relational databases** | PostgreSQL, MySQL |
+| **NoSQL & caching** | Amazon DynamoDB, MongoDB, Redis |
+| **Data warehousing** | Snowflake |
 | **Containers & infrastructure** | Docker, Kubernetes, Terraform |
 | **CI/CD** | Jenkins, GitHub Actions, AWS CodeDeploy |
 
