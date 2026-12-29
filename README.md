@@ -23,7 +23,7 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 - **LLMs** · Prompt design, structured outputs, and tool calling with Spring AI, LangChain4j, and Amazon Bedrock
 - **Retrieval (RAG)** · Document ingestion, embeddings, vector search with pgvector, and citations
 - **Agentic AI** · AI agents, Model Context Protocol (MCP), guardrails, and evaluation
-- **Coding assistants** · Claude, GitHub Copilot, ChatGPT, and Codex
+- **Coding assistants** · Claude, Google Gemini, GitHub Copilot, ChatGPT, and Codex
 
 ## ![](./assets/code.svg) My engineering stack
 
