@@ -6,9 +6,12 @@ I currently work on tools that help banking teams investigate fraud. I build Vue
 
 ## AI application engineering
 
-I’m exploring **Spring AI**, **LangChain4j**, and **Amazon Bedrock**. I’m especially interested in how assistants can cite their sources, respect a user’s permissions when calling tools, and recognize when they don’t have enough evidence to answer.
+I’m exploring how to build AI features that cite their sources, respect user permissions, and recognize when there’s too little evidence to answer.
 
-My current learning covers retrieval-augmented generation (RAG), embeddings, pgvector, MCP, AI agents, guardrails, and evaluation.
+- **AI coding assistants** · Claude, GitHub Copilot, ChatGPT, and Codex
+- **Large language models (LLMs)** · Prompt design, structured outputs, and tool calling with Spring AI, LangChain4j, and Amazon Bedrock
+- **Retrieval-augmented generation (RAG)** · Document ingestion, embeddings, vector search with pgvector, and citations
+- **Agents and evaluation** · Model Context Protocol (MCP), agent workflows, guardrails, and tests for answer quality and access control
 
 ## Technologies I work with
 
