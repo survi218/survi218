@@ -4,9 +4,9 @@ I’m **Suren**, a senior software engineer with 9+ years of experience. I build
 
 I currently work on tools that help banking teams investigate fraud. I build Vue.js micro-frontends, write APIs in Python on AWS Lambda, and develop business services in Java and Spring Boot. I also support these applications on call, tracing failures across services and investigating what changed after a deployment.
 
-## AWS & cloud engineering
+## Distributed systems & cloud engineering
 
-I use Lambda and API Gateway for Python APIs, run containerized services on AWS, and use CloudWatch to investigate production issues.
+I work with **Docker** and **Kubernetes** to run containerized services, and with **Kafka**, **SQS**, and **SNS** for asynchronous communication. I’m especially interested in how services recover when a request times out or a message arrives twice.
 
 | Area | AWS services |
 | --- | --- |
@@ -37,12 +37,14 @@ I’m exploring how to build AI features that cite their sources, respect user p
 | Observability and on-call | Splunk, New Relic, ELK Stack, PagerDuty |
 | Data | PostgreSQL, Redis, MongoDB, Snowflake |
 | Event streaming | Apache Kafka |
-| Infrastructure and delivery | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions |
+| Containers and orchestration | Docker, Kubernetes, Amazon ECS and EKS |
+| Infrastructure and delivery | Terraform, Jenkins, GitHub Actions |
 
 <details>
 <summary>Tools and practices I’m exploring next</summary>
 
 - **Identity and access** · OpenID Connect, passkeys, step-up MFA, and fine-grained entitlements
+- **Kubernetes and GitOps** · kind, Minikube, Helm, Kustomize, Argo CD, autoscaling, and rolling updates
 - **Reliability** · OpenTelemetry, Prometheus, Grafana, and Resilience4j
 - **Testing and delivery** · Testcontainers, Playwright, SonarQube, Dependabot, Trivy, Amazon ECR, AWS AppConfig, and canary deployments
 
