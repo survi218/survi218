@@ -1,6 +1,6 @@
 ![Suren · Senior Software Engineer · Full-stack development, cloud and applied AI](./suren.svg)
 
-I’m **Suren**, a senior software engineer with **9+ years of experience** building financial applications. My focus is Java backends and distributed systems on AWS.
+I’m **Suren**, a senior software engineer with **9+ years of experience** building financial applications. I focus on Java microservices and distributed systems on AWS.
 
 ![Java](./assets/java.svg) ![Spring Boot](./assets/spring.svg) ![AWS](./assets/aws.svg) ![Kafka](./assets/kafka.svg) ![Docker](./assets/docker.svg) ![Kubernetes](./assets/k8s.svg)
 
@@ -46,6 +46,7 @@ I’m exploring how to build assistants that cite their sources, respect user pe
 <details>
 <summary>Tools and practices I’m exploring next</summary>
 
+- **API design** · GraphQL for querying related data across services
 - **Identity and access** · OpenID Connect, passkeys, step-up MFA, and fine-grained entitlements
 - **Kubernetes and GitOps** · kind, Minikube, Helm, Kustomize, Argo CD, and autoscaling
 - **Reliability** · OpenTelemetry, Prometheus, Grafana, and Resilience4j
