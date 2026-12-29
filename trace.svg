@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264">
+<title>Suren — a request trace across a web client, API and database</title>
+<defs><pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="10" cy="10" r="1.1" fill="#263e3b"/></pattern>
+<linearGradient id="g"><stop stop-color="#0b1619"/><stop offset="1" stop-color="#102a26"/></linearGradient></defs>
+<rect width="1200" height="264" rx="14" fill="url(#g)"/>
+<rect x="540" width="650" height="264" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="68" font-size="18" font-weight="bold" letter-spacing="3" fill="#77e2b0">SENIOR SOFTWARE ENGINEER</text>
+<text x="43" y="151" fill="#f3faf6" font-size="84" letter-spacing="-3" font-weight="bold">Suren</text>
+<text x="49" y="206" fill="#c3d8d1" font-size="25">Java  ·  Distributed systems  ·  Applied AI</text></g>
+<g font-family="monospace" font-size="18" fill="#d5eee4">
+<text x="602" y="57" letter-spacing="2" fill="#81c6ac">REQUEST TRACE</text>
+<path d="M708 76V214 M818 76V214 M928 76V214 M1038 76V214 M1148 76V214" stroke="#426157" stroke-dasharray="3 5"/>
+<text x="602" y="103">web</text><rect x="708" y="85" width="440" height="22" rx="5" fill="#40896b"/>
+<text x="602" y="151">api</text><rect x="763" y="133" width="330" height="22" rx="5" fill="#5dca94"/>
+<text x="602" y="199">db</text><rect x="818" y="181" width="220" height="22" rx="5" fill="#aff7bb"/>
+</g></svg>
