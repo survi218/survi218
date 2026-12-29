@@ -1,23 +1,36 @@
-![Suren, Senior Software Engineer — Java, distributed systems and applied AI. A request trace spans the web client, API and database.](./trace.svg)
+![Suren · Senior Software Engineer · Full-stack development, cloud and applied AI](./suren.svg)
 
-> **What happens if the transfer succeeds, but the response never reaches the customer?**
+I’m **Suren**, a senior software engineer with 9+ years of experience. I build full-stack applications for financial services, with a focus on Java backends and distributed systems on AWS.
 
-I’m **Suren**, a senior software engineer with 9+ years of experience building backend systems for financial applications. I work mostly with **Java, Spring Boot, Kafka, PostgreSQL and AWS**.
+I currently work on tools that help banking teams investigate fraud. I build Vue.js micro-frontends, write APIs in Python on AWS Lambda, and develop business services in Java and Spring Boot. I also support these applications on call, tracing failures across services and investigating what changed after a deployment.
 
-I like questions like the one above because they follow me from the database to the user interface. Can the customer safely retry? Can the team on call tell whether the money moved?
+## AI application engineering
 
-## Nine years later, back to BankingApp
+I’m exploring **Spring AI**, **LangChain4j**, and **Amazon Bedrock**. I’m especially interested in how assistants can cite their sources, respect a user’s permissions when calling tools, and recognize when they don’t have enough evidence to answer.
 
-I built [BankingApp](https://github.com/survi218/BankingApp) when I was learning Spring. The original used Java 8 and Thymeleaf. I’m revisiting it now, one feature at a time, and keeping the original around so you can compare the two.
+My current learning covers retrieval-augmented generation (RAG), embeddings, pgvector, MCP, AI agents, guardrails, and evaluation.
 
-The first working preview connects a [Java 25 and Spring Boot API](https://github.com/survi218/banking-app-api/pull/1) to an [Angular dashboard](https://github.com/survi218/banking-app-web/pull/1). It shows balances from a PostgreSQL database seeded with sample accounts.
+## Technologies I work with
 
-**Next up** · [Safe retries and transaction rollback](https://github.com/survi218/BankingApp/issues/5) · [Fraud detection and human review](https://github.com/survi218/BankingApp/blob/master/FRAUD.md)
+| Area | Tools and technologies |
+| --- | --- |
+| Programming languages | Java, Python, TypeScript, JavaScript, Go, SQL |
+| Frontend | Vue.js, Angular, React, HTML, CSS, micro-frontends |
+| Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js, REST APIs |
+| Security | Spring Security, OAuth 2.0, JWT, role-based access control, AWS IAM |
+| Observability and on-call | Splunk, New Relic, Amazon CloudWatch, ELK Stack, PagerDuty |
+| Data | PostgreSQL, DynamoDB, Redis, MongoDB, Snowflake |
+| Messaging | Apache Kafka, Amazon SQS, Amazon SNS |
+| AWS | Lambda, API Gateway, ECS, Fargate, EKS, EC2, RDS, S3 |
+| Infrastructure and delivery | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions |
 
-## What I’m exploring in AI
+<details>
+<summary>Tools and practices I’m exploring next</summary>
 
-I’m designing a [read-only banking assistant](https://github.com/survi218/BankingApp/issues/8) with Spring AI. My first test question is *“How did my restaurant spending change over the last three months?”* The backend checks permissions and calculates the totals. The model’s job is to explain the difference.
+- **Identity and access** · OpenID Connect, passkeys, step-up MFA, and fine-grained entitlements
+- **Reliability** · OpenTelemetry, Prometheus, Grafana, and Resilience4j
+- **Testing and delivery** · Testcontainers, Playwright, SonarQube, Dependabot, Trivy, Amazon ECR, AWS AppConfig, and canary deployments
 
----
+</details>
 
-[Project roadmap](https://github.com/survi218/BankingApp/blob/master/ROADMAP.md) · [Release plan](https://github.com/survi218/BankingApp/blob/master/RELEASES.md) · [More repositories](https://github.com/survi218?tab=repositories)
+**Side project** · I’m revisiting [BankingApp](https://github.com/survi218/BankingApp), a Java project I first built nine years ago, with Spring Boot, PostgreSQL, and Angular.
