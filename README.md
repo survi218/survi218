@@ -4,6 +4,19 @@ I’m **Suren**, a senior software engineer with 9+ years of experience. I build
 
 I currently work on tools that help banking teams investigate fraud. I build Vue.js micro-frontends, write APIs in Python on AWS Lambda, and develop business services in Java and Spring Boot. I also support these applications on call, tracing failures across services and investigating what changed after a deployment.
 
+## AWS & cloud engineering
+
+I use Lambda and API Gateway for Python APIs, run containerized services on AWS, and use CloudWatch to investigate production issues.
+
+| Area | AWS services |
+| --- | --- |
+| Serverless APIs | AWS Lambda, Amazon API Gateway |
+| Compute and containers | Amazon EC2, ECS, EKS, AWS Fargate |
+| Networking and traffic routing | Amazon VPC, Route 53, Application Load Balancer (ALB) |
+| Databases and storage | Amazon RDS for PostgreSQL, DynamoDB, S3 |
+| Queues and notifications | Amazon SQS, SNS |
+| Access and monitoring | AWS Identity and Access Management (IAM), Amazon CloudWatch |
+
 ## AI application engineering
 
 I’m exploring how to build AI features that cite their sources, respect user permissions, and recognize when there’s too little evidence to answer.
@@ -20,11 +33,10 @@ I’m exploring how to build AI features that cite their sources, respect user p
 | Programming languages | Java, Python, TypeScript, JavaScript, Go, SQL |
 | Frontend | Vue.js, Angular, React, HTML, CSS, micro-frontends |
 | Backend | Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Node.js, REST APIs |
-| Security | Spring Security, OAuth 2.0, JWT, role-based access control, AWS IAM |
-| Observability and on-call | Splunk, New Relic, Amazon CloudWatch, ELK Stack, PagerDuty |
-| Data | PostgreSQL, DynamoDB, Redis, MongoDB, Snowflake |
-| Messaging | Apache Kafka, Amazon SQS, Amazon SNS |
-| AWS | Lambda, API Gateway, ECS, Fargate, EKS, EC2, RDS, S3 |
+| Security | Spring Security, OAuth 2.0, JWT, role-based access control |
+| Observability and on-call | Splunk, New Relic, ELK Stack, PagerDuty |
+| Data | PostgreSQL, Redis, MongoDB, Snowflake |
+| Event streaming | Apache Kafka |
 | Infrastructure and delivery | Docker, Kubernetes, Terraform, Jenkins, GitHub Actions |
 
 <details>
